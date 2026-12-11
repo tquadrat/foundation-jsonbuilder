@@ -34,12 +34,12 @@ import org.tquadrat.foundation.jsonbuilder.JSONNumber;
  *  {@link JSONNumber}.}</p>
  *
  *  @author Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: JSONNumberImpl.java 1190 2026-04-08 13:27:20Z tquadrat $
+ *  @version $Id: JSONNumberImpl.java 1303 2026-11-24 01:38:28Z tquadrat $
  *  @since 0.25.0
  *
  *  @UMLGraph.link
  */
-@ClassVersion( sourceVersion = "$Id: JSONNumberImpl.java 1190 2026-04-08 13:27:20Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: JSONNumberImpl.java 1303 2026-11-24 01:38:28Z tquadrat $" )
 @API( status = INTERNAL, since = "0.25.0" )
 public final class JSONNumberImpl implements JSONNumber
 {
