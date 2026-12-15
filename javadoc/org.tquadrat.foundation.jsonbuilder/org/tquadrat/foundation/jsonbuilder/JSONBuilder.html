@@ -32,7 +32,7 @@ loadScripts(document, 'script');</script>
 <noscript>
 <div>JavaScript is disabled on your browser.</div>
 </noscript>
-<header role="banner"><div style="overflow:auto;"><img src="../../../../../resources/tquadrat_logo.jpg" alt="tquadrat.org"style="float:right;"><div style="font-family:sans-serif;font-size:40px;font-weight:bold;padding-left:30px;"><p>tquadrat's <i>Foundation</i> Library<br>org.tquadrat.foundation.jsonbuilder 0.25.16 API</p></div>      <p>Build: 2026-12-14T14:40:36.266353958Z[UTC]</p>      </div>
+<header role="banner"><div style="overflow:auto;"><img src="../../../../../resources/tquadrat_logo.jpg" alt="tquadrat.org"style="float:right;"><div style="font-family:sans-serif;font-size:40px;font-weight:bold;padding-left:30px;"><p>tquadrat's <i>Foundation</i> Library<br>org.tquadrat.foundation.jsonbuilder 0.25.16 API</p></div>      <p>Build: 2026-12-15T08:04:24.640470905Z[UTC]</p>      </div>
 <nav role="navigation">
 <!-- ========= START OF TOP NAVBAR ======= -->
 <div class="top-nav" id="navbar-top">
@@ -83,17 +83,17 @@ loadScripts(document, 'script');</script>
 <li><a href="#copyObject(org.tquadrat.foundation.jsonbuilder.JSONObject)" tabindex="0">copyObject(JSONObject)</a></li>
 <li><a href="#createArray()" tabindex="0">createArray()</a></li>
 <li><a href="#createArray(int)" tabindex="0">createArray(int)</a></li>
-<li><a href="#createArray(java.math.BigDecimal%5B%5D)" tabindex="0">createArray(BigDecimal[])</a></li>
-<li><a href="#createArray(java.math.BigInteger%5B%5D)" tabindex="0">createArray(BigInteger[])</a></li>
-<li><a href="#createArray(double%5B%5D)" tabindex="0">createArray(double[])</a></li>
-<li><a href="#createArray(java.lang.Double%5B%5D)" tabindex="0">createArray(Double[])</a></li>
-<li><a href="#createArray(float%5B%5D)" tabindex="0">createArray(float[])</a></li>
-<li><a href="#createArray(java.lang.Float%5B%5D)" tabindex="0">createArray(Float[])</a></li>
-<li><a href="#createArray(int%5B%5D)" tabindex="0">createArray(int[])</a></li>
-<li><a href="#createArray(java.lang.Integer%5B%5D)" tabindex="0">createArray(Integer[])</a></li>
-<li><a href="#createArray(org.tquadrat.foundation.jsonbuilder.JSONValue%5B%5D)" tabindex="0">createArray(JSONValue[])</a></li>
-<li><a href="#createArray(long%5B%5D)" tabindex="0">createArray(long[])</a></li>
-<li><a href="#createArray(java.lang.Long%5B%5D)" tabindex="0">createArray(Long[])</a></li>
+<li><a href="#createArray(java.math.BigDecimal...)" tabindex="0">createArray(BigDecimal...)</a></li>
+<li><a href="#createArray(java.math.BigInteger...)" tabindex="0">createArray(BigInteger...)</a></li>
+<li><a href="#createArray(double...)" tabindex="0">createArray(double...)</a></li>
+<li><a href="#createArray(java.lang.Double...)" tabindex="0">createArray(Double...)</a></li>
+<li><a href="#createArray(float...)" tabindex="0">createArray(float...)</a></li>
+<li><a href="#createArray(java.lang.Float...)" tabindex="0">createArray(Float...)</a></li>
+<li><a href="#createArray(int...)" tabindex="0">createArray(int...)</a></li>
+<li><a href="#createArray(java.lang.Integer...)" tabindex="0">createArray(Integer...)</a></li>
+<li><a href="#createArray(org.tquadrat.foundation.jsonbuilder.JSONValue...)" tabindex="0">createArray(JSONValue...)</a></li>
+<li><a href="#createArray(long...)" tabindex="0">createArray(long...)</a></li>
+<li><a href="#createArray(java.lang.Long...)" tabindex="0">createArray(Long...)</a></li>
 <li><a href="#createArray(java.util.function.Supplier)" tabindex="0">createArray(Supplier)</a></li>
 <li><a href="#createArray(java.lang.String...)" tabindex="0">createArray(String...)</a></li>
 <li><a href="#createObject()" tabindex="0">createObject()</a></li>
@@ -153,8 +153,8 @@ and
 <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONArray</code></a>
 are <i>not</i> thread-safe.</p></div>
 <dl class="notes">
-<dt>Extauthor:</dt>
-<dd>Thomas Thrien - thomas.thrien@tquadrat.org</dd>
+<dt><span class="simpleTagLabel">Author:</span></dt>
+  <dd>Thomas Thrien (<a href="mailto:thomas.thrien@tquadrat.org">thomas.thrien@tquadrat.org</a>)</dd>
 <dt>Version:</dt>
 <dd>$Id: JSONBuilder.java 1258 2026-06-04 18:33:06Z tquadrat $</dd>
 <dt>Since:</dt>
@@ -201,8 +201,8 @@ is formatted: 2.</div>
 <div class="col-first odd-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second odd-row-color"><code><a href="#JSONField_Unit" class="member-name-link">JSONField_Unit</a></code></div>
 <div class="col-last odd-row-color">
-<div class="block">The name of the JSON String that holds the unit for the dimension from
-a
+<div class="block">The name of the JSON String that holds the unit for the
+dimension from a
 <a href="https://tquadrat.github.io/foundation-base/javadoc/org.tquadrat.foundation.base/org/tquadrat/foundation/lang/value/DimensionedValue.html" title="class or interface in org.tquadrat.foundation.lang.value" class="external-link"><code>DimensionedValue</code></a>:
 "Unit".</div>
 </div>
@@ -244,14 +244,14 @@ a
 <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONArray</code></a>.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code>default <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code><a href="#createArray(double%5B%5D)" class="member-name-link">createArray</a><wbr>(double[]&nbsp;values)</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code><a href="#createArray(double...)" class="member-name-link">createArray</a><wbr>(double...&nbsp;values)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5">
 <div class="block">Returns a new instance of
 <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONArray</code></a>
 that is populated with the values from the given array.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code>default <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code><a href="#createArray(float%5B%5D)" class="member-name-link">createArray</a><wbr>(float[]&nbsp;values)</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code><a href="#createArray(float...)" class="member-name-link">createArray</a><wbr>(float...&nbsp;values)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5">
 <div class="block">Returns a new instance of
 <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONArray</code></a>
@@ -266,42 +266,42 @@ with the given number of elements, all set to
 <a href="JSONLiteral.html#NULL"><code>JSONLiteral.NULL</code></a>.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code>default <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code><a href="#createArray(int%5B%5D)" class="member-name-link">createArray</a><wbr>(int[]&nbsp;values)</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code><a href="#createArray(int...)" class="member-name-link">createArray</a><wbr>(int...&nbsp;values)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5">
 <div class="block">Returns a new instance of
 <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONArray</code></a>
 that is populated with the values from the given array.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code>default <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code><a href="#createArray(long%5B%5D)" class="member-name-link">createArray</a><wbr>(long[]&nbsp;values)</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code><a href="#createArray(long...)" class="member-name-link">createArray</a><wbr>(long...&nbsp;values)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5">
 <div class="block">Returns a new instance of
 <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONArray</code></a>
 that is populated with the values from the given array.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code>default <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code><a href="#createArray(java.lang.Double%5B%5D)" class="member-name-link">createArray</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Double.html" title="class or interface in java.lang" class="external-link">Double</a>[]&nbsp;values)</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code><a href="#createArray(java.lang.Double...)" class="member-name-link">createArray</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Double.html" title="class or interface in java.lang" class="external-link">Double</a>...&nbsp;values)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5">
 <div class="block">Returns a new instance of
 <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONArray</code></a>
 that is populated with the values from the given array.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code>default <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code><a href="#createArray(java.lang.Float%5B%5D)" class="member-name-link">createArray</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Float.html" title="class or interface in java.lang" class="external-link">Float</a>[]&nbsp;values)</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code><a href="#createArray(java.lang.Float...)" class="member-name-link">createArray</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Float.html" title="class or interface in java.lang" class="external-link">Float</a>...&nbsp;values)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5">
 <div class="block">Returns a new instance of
 <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONArray</code></a>
 that is populated with the values from the given array.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code>default <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code><a href="#createArray(java.lang.Integer%5B%5D)" class="member-name-link">createArray</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Integer.html" title="class or interface in java.lang" class="external-link">Integer</a>[]&nbsp;values)</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code><a href="#createArray(java.lang.Integer...)" class="member-name-link">createArray</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Integer.html" title="class or interface in java.lang" class="external-link">Integer</a>...&nbsp;values)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5">
 <div class="block">Returns a new instance of
 <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONArray</code></a>
 that is populated with the values from the given array.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code>default <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code><a href="#createArray(java.lang.Long%5B%5D)" class="member-name-link">createArray</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Long.html" title="class or interface in java.lang" class="external-link">Long</a>[]&nbsp;values)</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code><a href="#createArray(java.lang.Long...)" class="member-name-link">createArray</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Long.html" title="class or interface in java.lang" class="external-link">Long</a>...&nbsp;values)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5">
 <div class="block">Returns a new instance of
 <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONArray</code></a>
@@ -315,14 +315,14 @@ that is populated with the values from the given array.</div>
 that is populated with the values from the given array.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code>default <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code><a href="#createArray(java.math.BigDecimal%5B%5D)" class="member-name-link">createArray</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/math/BigDecimal.html" title="class or interface in java.math" class="external-link">BigDecimal</a>[]&nbsp;values)</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code><a href="#createArray(java.math.BigDecimal...)" class="member-name-link">createArray</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/math/BigDecimal.html" title="class or interface in java.math" class="external-link">BigDecimal</a>...&nbsp;values)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5">
 <div class="block">Returns a new instance of
 <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONArray</code></a>
 that is populated with the values from the given array.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code>default <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code><a href="#createArray(java.math.BigInteger%5B%5D)" class="member-name-link">createArray</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/math/BigInteger.html" title="class or interface in java.math" class="external-link">BigInteger</a>[]&nbsp;values)</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code><a href="#createArray(java.math.BigInteger...)" class="member-name-link">createArray</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/math/BigInteger.html" title="class or interface in java.math" class="external-link">BigInteger</a>...&nbsp;values)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5">
 <div class="block">Returns a new instance of
 <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONArray</code></a>
@@ -337,7 +337,7 @@ that is populated with the return value from the given
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/function/Supplier.html" title="class or interface in java.util.function" class="external-link"><code>Supplier&lt;JSONValue []&gt;</code></a>.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code>default <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code><a href="#createArray(org.tquadrat.foundation.jsonbuilder.JSONValue%5B%5D)" class="member-name-link">createArray</a><wbr>(<a href="JSONValue.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONValue</a>[]&nbsp;values)</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code><a href="#createArray(org.tquadrat.foundation.jsonbuilder.JSONValue...)" class="member-name-link">createArray</a><wbr>(<a href="JSONValue.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONValue</a>...&nbsp;values)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5">
 <div class="block">Returns a new instance of
 <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONArray</code></a>
@@ -351,7 +351,7 @@ that is populated with the values from the given array.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code>default <a href="JSONObject.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONObject</a></code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code><a href="#createObject(java.util.Collection,java.util.function.Function)" class="member-name-link">createObject</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Collection.html" title="class or interface in java.util" class="external-link">Collection</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&gt;&nbsp;names,
- <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/function/Function.html" title="class or interface in java.util.function" class="external-link">Function</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>, <a href="JSONValue.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONValue</a>&gt;&nbsp;provider)</code></div>
+ <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/function/Function.html" title="class or interface in java.util.function" class="external-link">Function</a>&lt;? super <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>, ? extends <a href="JSONValue.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONValue</a>&gt;&nbsp;provider)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5">
 <div class="block">Returns a new instance of
 <a href="JSONObject.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONObject</code></a>
@@ -512,10 +512,10 @@ instance that represents the <code>null</code> value.</div>
 <section class="detail" id="DEFAULT_INDENTATION">
 <h3>DEFAULT_INDENTATION</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type">int</span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-81">DEFAULT_INDENTATION</a></span></div>
-<div class="block">The indentation that is used when a
+<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type">int</span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-82">DEFAULT_INDENTATION</a></span></div>
+<div class="block"><p>The indentation that is used when a
 <a href="JSONValue.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONValue</code></a>
-is formatted: 2.</div>
+is formatted: 2.</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -532,11 +532,11 @@ is formatted: 2.</div>
 <section class="detail" id="JSONField_Unit">
 <h3>JSONField_Unit</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-91">JSONField_Unit</a></span></div>
-<div class="block">The name of the JSON String that holds the unit for the dimension from
-a
+<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-92">JSONField_Unit</a></span></div>
+<div class="block"><p>The name of the JSON String that holds the unit for the
+dimension from a
 <a href="https://tquadrat.github.io/foundation-base/javadoc/org.tquadrat.foundation.base/org/tquadrat/foundation/lang/value/DimensionedValue.html" title="class or interface in org.tquadrat.foundation.lang.value" class="external-link"><code>DimensionedValue</code></a>:
-"Unit".</div>
+"Unit".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -553,10 +553,10 @@ a
 <section class="detail" id="JSONField_Value">
 <h3>JSONField_Value</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-100">JSONField_Value</a></span></div>
-<div class="block">The name of the JSON Number that holds the value from a
+<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-102">JSONField_Value</a></span></div>
+<div class="block"><p>The name of the JSON Number that holds the value from a
 <a href="https://tquadrat.github.io/foundation-base/javadoc/org.tquadrat.foundation.base/org/tquadrat/foundation/lang/value/DimensionedValue.html" title="class or interface in org.tquadrat.foundation.lang.value" class="external-link"><code>DimensionedValue</code></a>:
-"Value".</div>
+"Value".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -581,7 +581,7 @@ a
 <section class="detail" id="copyArray(org.tquadrat.foundation.jsonbuilder.JSONArray)">
 <h3>copyArray</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-111">copyArray</a></span><wbr><span class="parameters">(<a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a>&nbsp;source)</span></div>
+<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-114">copyArray</a></span><wbr><span class="parameters">(<a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a>&nbsp;source)</span></div>
 <div class="block"><p>Returns a deep copy of the given JSON array.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
@@ -596,7 +596,7 @@ a
 <section class="detail" id="copyObject(org.tquadrat.foundation.jsonbuilder.JSONObject)">
 <h3>copyObject</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="JSONObject.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONObject</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-125">copyObject</a></span><wbr><span class="parameters">(<a href="JSONObject.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONObject</a>&nbsp;source)</span></div>
+<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="JSONObject.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONObject</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-128">copyObject</a></span><wbr><span class="parameters">(<a href="JSONObject.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONObject</a>&nbsp;source)</span></div>
 <div class="block"><p>Returns a deep copy of the given JSON object.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
@@ -611,7 +611,7 @@ a
 <section class="detail" id="createArray()">
 <h3>createArray</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="return-type"><a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-139">createArray</a></span>()</div>
+<div class="member-signature"><span class="return-type"><a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-142">createArray</a></span>()</div>
 <div class="block"><p>Returns a new empty instance of
 <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONArray</code></a>.</p></div>
 <dl class="notes">
@@ -625,7 +625,7 @@ a
 <section class="detail" id="createArray(int)">
 <h3>createArray</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-150">createArray</a></span><wbr><span class="parameters">(int&nbsp;elementCount)</span></div>
+<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-153">createArray</a></span><wbr><span class="parameters">(int&nbsp;elementCount)</span></div>
 <div class="block"><p>Returns a new instance of
 <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONArray</code></a>
 with the given number of elements, all set to
@@ -640,10 +640,10 @@ with the given number of elements, all set to
 </section>
 </li>
 <li>
-<section class="detail" id="createArray(java.math.BigDecimal[])">
+<section class="detail" id="createArray(java.math.BigDecimal...)">
 <h3>createArray</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-167">createArray</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/math/BigDecimal.html" title="class or interface in java.math" class="external-link">BigDecimal</a>[]&nbsp;values)</span></div>
+<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-170">createArray</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/math/BigDecimal.html" title="class or interface in java.math" class="external-link">BigDecimal</a>...&nbsp;values)</span></div>
 <div class="block"><p>Returns a new instance of
 <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONArray</code></a>
 that is populated with the values from the given array.</p></div>
@@ -657,10 +657,10 @@ that is populated with the values from the given array.</p></div>
 </section>
 </li>
 <li>
-<section class="detail" id="createArray(java.math.BigInteger[])">
+<section class="detail" id="createArray(java.math.BigInteger...)">
 <h3>createArray</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-187">createArray</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/math/BigInteger.html" title="class or interface in java.math" class="external-link">BigInteger</a>[]&nbsp;values)</span></div>
+<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-190">createArray</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/math/BigInteger.html" title="class or interface in java.math" class="external-link">BigInteger</a>...&nbsp;values)</span></div>
 <div class="block"><p>Returns a new instance of
 <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONArray</code></a>
 that is populated with the values from the given array.</p></div>
@@ -674,10 +674,10 @@ that is populated with the values from the given array.</p></div>
 </section>
 </li>
 <li>
-<section class="detail" id="createArray(double[])">
+<section class="detail" id="createArray(double...)">
 <h3>createArray</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-207">createArray</a></span><wbr><span class="parameters">(double[]&nbsp;values)</span></div>
+<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-210">createArray</a></span><wbr><span class="parameters">(double...&nbsp;values)</span></div>
 <div class="block"><p>Returns a new instance of
 <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONArray</code></a>
 that is populated with the values from the given array.</p></div>
@@ -691,10 +691,10 @@ that is populated with the values from the given array.</p></div>
 </section>
 </li>
 <li>
-<section class="detail" id="createArray(java.lang.Double[])">
+<section class="detail" id="createArray(java.lang.Double...)">
 <h3>createArray</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-227">createArray</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Double.html" title="class or interface in java.lang" class="external-link">Double</a>[]&nbsp;values)</span></div>
+<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-230">createArray</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Double.html" title="class or interface in java.lang" class="external-link">Double</a>...&nbsp;values)</span></div>
 <div class="block"><p>Returns a new instance of
 <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONArray</code></a>
 that is populated with the values from the given array.</p></div>
@@ -708,10 +708,10 @@ that is populated with the values from the given array.</p></div>
 </section>
 </li>
 <li>
-<section class="detail" id="createArray(float[])">
+<section class="detail" id="createArray(float...)">
 <h3>createArray</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-247">createArray</a></span><wbr><span class="parameters">(float[]&nbsp;values)</span></div>
+<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-250">createArray</a></span><wbr><span class="parameters">(float...&nbsp;values)</span></div>
 <div class="block"><p>Returns a new instance of
 <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONArray</code></a>
 that is populated with the values from the given array.</p></div>
@@ -725,10 +725,10 @@ that is populated with the values from the given array.</p></div>
 </section>
 </li>
 <li>
-<section class="detail" id="createArray(java.lang.Float[])">
+<section class="detail" id="createArray(java.lang.Float...)">
 <h3>createArray</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-267">createArray</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Float.html" title="class or interface in java.lang" class="external-link">Float</a>[]&nbsp;values)</span></div>
+<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-270">createArray</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Float.html" title="class or interface in java.lang" class="external-link">Float</a>...&nbsp;values)</span></div>
 <div class="block"><p>Returns a new instance of
 <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONArray</code></a>
 that is populated with the values from the given array.</p></div>
@@ -742,10 +742,10 @@ that is populated with the values from the given array.</p></div>
 </section>
 </li>
 <li>
-<section class="detail" id="createArray(int[])">
+<section class="detail" id="createArray(int...)">
 <h3>createArray</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-287">createArray</a></span><wbr><span class="parameters">(int[]&nbsp;values)</span></div>
+<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-290">createArray</a></span><wbr><span class="parameters">(int...&nbsp;values)</span></div>
 <div class="block"><p>Returns a new instance of
 <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONArray</code></a>
 that is populated with the values from the given array.</p></div>
@@ -759,10 +759,10 @@ that is populated with the values from the given array.</p></div>
 </section>
 </li>
 <li>
-<section class="detail" id="createArray(java.lang.Integer[])">
+<section class="detail" id="createArray(java.lang.Integer...)">
 <h3>createArray</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-307">createArray</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Integer.html" title="class or interface in java.lang" class="external-link">Integer</a>[]&nbsp;values)</span></div>
+<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-310">createArray</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Integer.html" title="class or interface in java.lang" class="external-link">Integer</a>...&nbsp;values)</span></div>
 <div class="block"><p>Returns a new instance of
 <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONArray</code></a>
 that is populated with the values from the given array.</p></div>
@@ -776,10 +776,10 @@ that is populated with the values from the given array.</p></div>
 </section>
 </li>
 <li>
-<section class="detail" id="createArray(org.tquadrat.foundation.jsonbuilder.JSONValue[])">
+<section class="detail" id="createArray(org.tquadrat.foundation.jsonbuilder.JSONValue...)">
 <h3>createArray</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-327">createArray</a></span><wbr><span class="parameters">(<a href="JSONValue.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONValue</a>[]&nbsp;values)</span></div>
+<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-330">createArray</a></span><wbr><span class="parameters">(<a href="JSONValue.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONValue</a>...&nbsp;values)</span></div>
 <div class="block"><p>Returns a new instance of
 <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONArray</code></a>
 that is populated with the values from the given array.</p></div>
@@ -793,10 +793,10 @@ that is populated with the values from the given array.</p></div>
 </section>
 </li>
 <li>
-<section class="detail" id="createArray(long[])">
+<section class="detail" id="createArray(long...)">
 <h3>createArray</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-347">createArray</a></span><wbr><span class="parameters">(long[]&nbsp;values)</span></div>
+<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-350">createArray</a></span><wbr><span class="parameters">(long...&nbsp;values)</span></div>
 <div class="block"><p>Returns a new instance of
 <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONArray</code></a>
 that is populated with the values from the given array.</p></div>
@@ -810,10 +810,10 @@ that is populated with the values from the given array.</p></div>
 </section>
 </li>
 <li>
-<section class="detail" id="createArray(java.lang.Long[])">
+<section class="detail" id="createArray(java.lang.Long...)">
 <h3>createArray</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-367">createArray</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Long.html" title="class or interface in java.lang" class="external-link">Long</a>[]&nbsp;values)</span></div>
+<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-370">createArray</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Long.html" title="class or interface in java.lang" class="external-link">Long</a>...&nbsp;values)</span></div>
 <div class="block"><p>Returns a new instance of
 <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONArray</code></a>
 that is populated with the values from the given array.</p></div>
@@ -830,7 +830,7 @@ that is populated with the values from the given array.</p></div>
 <section class="detail" id="createArray(java.util.function.Supplier)">
 <h3>createArray</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-388">createArray</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/function/Supplier.html" title="class or interface in java.util.function" class="external-link">Supplier</a>&lt;<a href="JSONValue.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONValue</a>[]&gt;&nbsp;supplier)</span></div>
+<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-391">createArray</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/function/Supplier.html" title="class or interface in java.util.function" class="external-link">Supplier</a>&lt;<a href="JSONValue.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONValue</a>[]&gt;&nbsp;supplier)</span></div>
 <div class="block"><p>Returns a new instance of
 <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONArray</code></a>
 that is populated with the return value from the given
@@ -848,7 +848,7 @@ that is populated with the return value from the given
 <section class="detail" id="createArray(java.lang.String...)">
 <h3>createArray</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-408">createArray</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>...&nbsp;values)</span></div>
+<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONArray</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-411">createArray</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>...&nbsp;values)</span></div>
 <div class="block"><p>Returns a new instance of
 <a href="JSONArray.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONArray</code></a>
 that is populated with the values from the given array.</p></div>
@@ -865,7 +865,7 @@ that is populated with the values from the given array.</p></div>
 <section class="detail" id="createObject()">
 <h3>createObject</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="return-type"><a href="JSONObject.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONObject</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-426">createObject</a></span>()</div>
+<div class="member-signature"><span class="return-type"><a href="JSONObject.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONObject</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-429">createObject</a></span>()</div>
 <div class="block"><p>Returns a new empty instance of
 <a href="JSONObject.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONObject</code></a>.</p></div>
 <dl class="notes">
@@ -879,8 +879,8 @@ that is populated with the values from the given array.</p></div>
 <section class="detail" id="createObject(java.util.Collection,java.util.function.Function)">
 <h3>createObject</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="JSONObject.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONObject</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-441">createObject</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Collection.html" title="class or interface in java.util" class="external-link">Collection</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&gt;&nbsp;names,
- <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/function/Function.html" title="class or interface in java.util.function" class="external-link">Function</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>, <a href="JSONValue.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONValue</a>&gt;&nbsp;provider)</span></div>
+<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="JSONObject.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONObject</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-444">createObject</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Collection.html" title="class or interface in java.util" class="external-link">Collection</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&gt;&nbsp;names,
+ <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/function/Function.html" title="class or interface in java.util.function" class="external-link">Function</a>&lt;? super <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>, ? extends <a href="JSONValue.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONValue</a>&gt;&nbsp;provider)</span></div>
 <div class="block"><p>Returns a new instance of
 <a href="JSONObject.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONObject</code></a>
 that is populated with the values returned by the given
@@ -902,7 +902,7 @@ the <code>names</code> argument to this method.</p></div>
 <section class="detail" id="getIndentation()">
 <h3>getIndentation</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="return-type">int</span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-468">getIndentation</a></span>()</div>
+<div class="member-signature"><span class="return-type">int</span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-471">getIndentation</a></span>()</div>
 <div class="block"><p>Returns the indentation that is used when a
 <a href="JSONValue.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONValue</code></a>
 is formatted. If not set explicitly through a call to
@@ -928,7 +928,7 @@ will be returned.</p></div>
 <section class="detail" id="setIndentation(int)">
 <h3>setIndentation</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-479">setIndentation</a></span><wbr><span class="parameters">(int&nbsp;value)</span></div>
+<div class="member-signature"><span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-482">setIndentation</a></span><wbr><span class="parameters">(int&nbsp;value)</span></div>
 <div class="block"><p>Sets the indentation that is used when a
 <a href="JSONValue.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONValue</code></a>
 is formatted for pretty-printing.</div>
@@ -949,7 +949,7 @@ is formatted for pretty-printing.</div>
 <section class="detail" id="getInstance()">
 <h3>getInstance</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static</span>&nbsp;<span class="return-type"><a href="JSONBuilder.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONBuilder</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-488">getInstance</a></span>()</div>
+<div class="member-signature"><span class="modifiers">static</span>&nbsp;<span class="return-type"><a href="JSONBuilder.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONBuilder</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-491">getInstance</a></span>()</div>
 <div class="block"><p>Creates an instance of <code>JSONBuilder</code>.</p>
 <p>Each call to this method will return a new instance of
 <code>JSONBuilder</code>.</p></div>
@@ -964,12 +964,12 @@ is formatted for pretty-printing.</div>
 <section class="detail" id="valueOf(java.math.BigDecimal)">
 <h3>valueOf</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="return-type"><a href="JSONNumber.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONNumber</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-500">valueOf</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/math/BigDecimal.html" title="class or interface in java.math" class="external-link">BigDecimal</a>&nbsp;value)</span></div>
-<div class="block">Returns a
+<div class="member-signature"><span class="return-type"><a href="JSONNumber.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONNumber</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-503">valueOf</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/math/BigDecimal.html" title="class or interface in java.math" class="external-link">BigDecimal</a>&nbsp;value)</span></div>
+<div class="block"><p>Returns a
 <a href="JSONValue.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONValue</code></a>
 instance that represents the given
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/math/BigDecimal.html" title="class or interface in java.math" class="external-link"><code>BigDecimal</code></a>
-value.</div>
+value.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>value</code> - The value.</dd>
@@ -983,12 +983,12 @@ value.</div>
 <section class="detail" id="valueOf(java.math.BigInteger)">
 <h3>valueOf</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="return-type"><a href="JSONNumber.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONNumber</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-512">valueOf</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/math/BigInteger.html" title="class or interface in java.math" class="external-link">BigInteger</a>&nbsp;value)</span></div>
-<div class="block">Returns a
+<div class="member-signature"><span class="return-type"><a href="JSONNumber.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONNumber</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-515">valueOf</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/math/BigInteger.html" title="class or interface in java.math" class="external-link">BigInteger</a>&nbsp;value)</span></div>
+<div class="block"><p>Returns a
 <a href="JSONValue.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONValue</code></a>
 instance that represents the given
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/math/BigInteger.html" title="class or interface in java.math" class="external-link"><code>BigInteger</code></a>
-value.</div>
+value.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>value</code> - The value</dd>
@@ -1002,10 +1002,10 @@ value.</div>
 <section class="detail" id="valueOf(boolean)">
 <h3>valueOf</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="JSONLiteral.html" title="enum class in org.tquadrat.foundation.jsonbuilder">JSONLiteral</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-522">valueOf</a></span><wbr><span class="parameters">(boolean&nbsp;value)</span></div>
-<div class="block">Returns a
+<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="JSONLiteral.html" title="enum class in org.tquadrat.foundation.jsonbuilder">JSONLiteral</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-525">valueOf</a></span><wbr><span class="parameters">(boolean&nbsp;value)</span></div>
+<div class="block"><p>Returns a
 <a href="JSONValue.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONValue</code></a>
-instance that represents the given <code>boolean</code> value.</div>
+instance that represents the given <code>boolean</code> value.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>value</code> - The value</dd>
@@ -1019,7 +1019,7 @@ instance that represents the given <code>boolean</code> value.</div>
 <section class="detail" id="valueOf(org.tquadrat.foundation.lang.value.DimensionedValue,T)">
 <h3 id="valueOf(org.tquadrat.foundation.lang.value.DimensionedValue,org.tquadrat.foundation.lang.value.Dimension)">valueOf</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="type-parameters">&lt;T extends <a href="https://tquadrat.github.io/foundation-base/javadoc/org.tquadrat.foundation.base/org/tquadrat/foundation/lang/value/Dimension.html" title="class or interface in org.tquadrat.foundation.lang.value" class="external-link">Dimension</a>&gt;</span>&nbsp;<span class="return-type"><a href="JSONObject.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONObject</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-549">valueOf</a></span><wbr><span class="parameters">(<a href="https://tquadrat.github.io/foundation-base/javadoc/org.tquadrat.foundation.base/org/tquadrat/foundation/lang/value/DimensionedValue.html" title="class or interface in org.tquadrat.foundation.lang.value" class="external-link">DimensionedValue</a>&lt;T&gt;&nbsp;value,
+<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="type-parameters">&lt;T extends <a href="https://tquadrat.github.io/foundation-base/javadoc/org.tquadrat.foundation.base/org/tquadrat/foundation/lang/value/Dimension.html" title="class or interface in org.tquadrat.foundation.lang.value" class="external-link">Dimension</a>&gt;</span>&nbsp;<span class="return-type"><a href="JSONObject.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONObject</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-552">valueOf</a></span><wbr><span class="parameters">(<a href="https://tquadrat.github.io/foundation-base/javadoc/org.tquadrat.foundation.base/org/tquadrat/foundation/lang/value/DimensionedValue.html" title="class or interface in org.tquadrat.foundation.lang.value" class="external-link">DimensionedValue</a>&lt;T&gt;&nbsp;value,
  T&nbsp;targetUnit)</span></div>
 <div class="block"><p>Returns a
 <a href="JSONValue.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONValue</code></a>
@@ -1049,10 +1049,10 @@ for the numerical value.</p></div>
 <section class="detail" id="valueOf(double)">
 <h3>valueOf</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="return-type"><a href="JSONNumber.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONNumber</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-567">valueOf</a></span><wbr><span class="parameters">(double&nbsp;value)</span></div>
-<div class="block">Returns a
+<div class="member-signature"><span class="return-type"><a href="JSONNumber.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONNumber</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-570">valueOf</a></span><wbr><span class="parameters">(double&nbsp;value)</span></div>
+<div class="block"><p>Returns a
 <a href="JSONValue.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONValue</code></a>
-instance that represents the given <code>double</code> value.</div>
+instance that represents the given <code>double</code> value.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>value</code> - The value</dd>
@@ -1066,12 +1066,12 @@ instance that represents the given <code>double</code> value.</div>
 <section class="detail" id="valueOf(java.lang.Double)">
 <h3>valueOf</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="return-type"><a href="JSONNumber.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONNumber</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-579">valueOf</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Double.html" title="class or interface in java.lang" class="external-link">Double</a>&nbsp;value)</span></div>
-<div class="block">Returns a
+<div class="member-signature"><span class="return-type"><a href="JSONNumber.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONNumber</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-582">valueOf</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Double.html" title="class or interface in java.lang" class="external-link">Double</a>&nbsp;value)</span></div>
+<div class="block"><p>Returns a
 <a href="JSONValue.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONValue</code></a>
 instance that represents the given
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Double.html" title="class or interface in java.lang" class="external-link"><code>Double</code></a>
-value.</div>
+value.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>value</code> - The value</dd>
@@ -1085,10 +1085,10 @@ value.</div>
 <section class="detail" id="valueOf(float)">
 <h3>valueOf</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="return-type"><a href="JSONNumber.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONNumber</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-589">valueOf</a></span><wbr><span class="parameters">(float&nbsp;value)</span></div>
-<div class="block">Returns a
+<div class="member-signature"><span class="return-type"><a href="JSONNumber.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONNumber</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-592">valueOf</a></span><wbr><span class="parameters">(float&nbsp;value)</span></div>
+<div class="block"><p>Returns a
 <a href="JSONValue.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONValue</code></a>
-instance that represents the given <code>float</code> value.</div>
+instance that represents the given <code>float</code> value.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>value</code> - The value</dd>
@@ -1102,12 +1102,12 @@ instance that represents the given <code>float</code> value.</div>
 <section class="detail" id="valueOf(java.lang.Float)">
 <h3>valueOf</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="return-type"><a href="JSONNumber.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONNumber</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-601">valueOf</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Float.html" title="class or interface in java.lang" class="external-link">Float</a>&nbsp;value)</span></div>
-<div class="block">Returns a
+<div class="member-signature"><span class="return-type"><a href="JSONNumber.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONNumber</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-604">valueOf</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Float.html" title="class or interface in java.lang" class="external-link">Float</a>&nbsp;value)</span></div>
+<div class="block"><p>Returns a
 <a href="JSONValue.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONValue</code></a>
 instance that represents the given
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Float.html" title="class or interface in java.lang" class="external-link"><code>Float</code></a>
-value.</div>
+value.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>value</code> - The value</dd>
@@ -1121,10 +1121,10 @@ value.</div>
 <section class="detail" id="valueOf(int)">
 <h3>valueOf</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="return-type"><a href="JSONNumber.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONNumber</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-611">valueOf</a></span><wbr><span class="parameters">(int&nbsp;value)</span></div>
-<div class="block">Returns a
+<div class="member-signature"><span class="return-type"><a href="JSONNumber.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONNumber</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-614">valueOf</a></span><wbr><span class="parameters">(int&nbsp;value)</span></div>
+<div class="block"><p>Returns a
 <a href="JSONValue.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONValue</code></a>
-instance that represents the given <code>int</code> value.</div>
+instance that represents the given <code>int</code> value.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>value</code> - The value</dd>
@@ -1138,12 +1138,12 @@ instance that represents the given <code>int</code> value.</div>
 <section class="detail" id="valueOf(java.lang.Integer)">
 <h3>valueOf</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="return-type"><a href="JSONNumber.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONNumber</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-623">valueOf</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Integer.html" title="class or interface in java.lang" class="external-link">Integer</a>&nbsp;value)</span></div>
-<div class="block">Returns a
+<div class="member-signature"><span class="return-type"><a href="JSONNumber.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONNumber</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-626">valueOf</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Integer.html" title="class or interface in java.lang" class="external-link">Integer</a>&nbsp;value)</span></div>
+<div class="block"><p>Returns a
 <a href="JSONValue.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONValue</code></a>
 instance that represents the given
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Integer.html" title="class or interface in java.lang" class="external-link"><code>Integer</code></a>
-value.</div>
+value.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>value</code> - The value</dd>
@@ -1157,10 +1157,10 @@ value.</div>
 <section class="detail" id="valueOf(long)">
 <h3>valueOf</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="return-type"><a href="JSONNumber.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONNumber</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-633">valueOf</a></span><wbr><span class="parameters">(long&nbsp;value)</span></div>
-<div class="block">Returns a
+<div class="member-signature"><span class="return-type"><a href="JSONNumber.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONNumber</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-636">valueOf</a></span><wbr><span class="parameters">(long&nbsp;value)</span></div>
+<div class="block"><p>Returns a
 <a href="JSONValue.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONValue</code></a>
-instance that represents the given <code>long</code> value.</div>
+instance that represents the given <code>long</code> value.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>value</code> - The value</dd>
@@ -1174,12 +1174,12 @@ instance that represents the given <code>long</code> value.</div>
 <section class="detail" id="valueOf(java.lang.Long)">
 <h3>valueOf</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="return-type"><a href="JSONNumber.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONNumber</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-645">valueOf</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Long.html" title="class or interface in java.lang" class="external-link">Long</a>&nbsp;value)</span></div>
-<div class="block">Returns a
+<div class="member-signature"><span class="return-type"><a href="JSONNumber.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONNumber</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-648">valueOf</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Long.html" title="class or interface in java.lang" class="external-link">Long</a>&nbsp;value)</span></div>
+<div class="block"><p>Returns a
 <a href="JSONValue.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONValue</code></a>
 instance that represents the given
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Long.html" title="class or interface in java.lang" class="external-link"><code>Long</code></a>
-value.</div>
+value.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>value</code> - The value</dd>
@@ -1193,12 +1193,12 @@ value.</div>
 <section class="detail" id="valueOf(java.lang.String)">
 <h3>valueOf</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="return-type"><a href="JSONString.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONString</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-657">valueOf</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;value)</span></div>
-<div class="block">Returns a
+<div class="member-signature"><span class="return-type"><a href="JSONString.html" title="interface in org.tquadrat.foundation.jsonbuilder">JSONString</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-660">valueOf</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;value)</span></div>
+<div class="block"><p>Returns a
 <a href="JSONValue.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONValue</code></a>
 instance that represents the given
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link"><code>String</code></a>
-value.</div>
+value.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>value</code> - The value</dd>
@@ -1212,10 +1212,10 @@ value.</div>
 <section class="detail" id="valueOfNull()">
 <h3>valueOfNull</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="JSONLiteral.html" title="enum class in org.tquadrat.foundation.jsonbuilder">JSONLiteral</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-666">valueOfNull</a></span>()</div>
-<div class="block">Returns a
+<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="JSONLiteral.html" title="enum class in org.tquadrat.foundation.jsonbuilder">JSONLiteral</a></span>&nbsp;<span class="element-name"><a href="../../../../../src-html/org.tquadrat.foundation.jsonbuilder/org/tquadrat/foundation/jsonbuilder/JSONBuilder.html#line-669">valueOfNull</a></span>()</div>
+<div class="block"><p>Returns a
 <a href="JSONValue.html" title="interface in org.tquadrat.foundation.jsonbuilder"><code>JSONValue</code></a>
-instance that represents the <code>null</code> value.</div>
+instance that represents the <code>null</code> value.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>The JSON value that represents <code>null</code>.</dd>

@@ -26,14 +26,13 @@ import java.util.Formatter;
 
 import org.apiguardian.api.API;
 import org.tquadrat.foundation.annotation.ClassVersion;
-import org.tquadrat.foundation.jsonbuilder.JSONNumber;
 import org.tquadrat.foundation.jsonbuilder.JSONString;
 
 /**
  *  <p>{@summary The implementation of the interface
  *  {@link JSONString}.}</p>
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
  *  @version $Id: JSONStringImpl.java 1190 2026-04-08 13:27:20Z tquadrat $
  *  @since 0.25.0
  *
@@ -47,7 +46,7 @@ public final class JSONStringImpl implements JSONString
     ====** Attributes **=======================================================
         \*------------*/
     /**
-     *  The value.
+     *  <p>{@summary The value.}</p>
      */
     private final String m_Value;
 
@@ -55,7 +54,7 @@ public final class JSONStringImpl implements JSONString
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  Creates a new instance of {@link JSONNumber}.
+     *  <p>{@summary {@constructor}}</p>>
      *
      *  @param  value   The value.
      */
@@ -83,7 +82,7 @@ public final class JSONStringImpl implements JSONString
     }   //  equals()
 
     /**
-     * {@inheritDoc}
+     *  {@inheritDoc}
      */
     @Override
     public final void formatTo( final Formatter formatter, final int flags, final int width, final int precision )

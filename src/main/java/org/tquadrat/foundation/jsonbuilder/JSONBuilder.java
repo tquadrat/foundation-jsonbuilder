@@ -57,12 +57,13 @@ import org.tquadrat.foundation.lang.value.DimensionedValue;
  *  {@link JSONArray}
  *  are <i>not</i> thread-safe.</p>
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
  *  @version $Id: JSONBuilder.java 1258 2026-06-04 18:33:06Z tquadrat $
  *  @since 0.25.0
  *
  *  @UMLGraph.link
  */
+@SuppressWarnings( "ClassWithTooManyMethods" )
 @ClassVersion( sourceVersion = "$Id: JSONBuilder.java 1258 2026-06-04 18:33:06Z tquadrat $" )
 @API( status = STABLE, since = "0.25.0" )
 public sealed interface JSONBuilder
@@ -72,31 +73,33 @@ public sealed interface JSONBuilder
     ====** Constants **========================================================
         \*-----------*/
     /**
-     *  The indentation that is used when a
+     *  <p>{@summary The indentation that is used when a
      *  {@link JSONValue}
-     *  is formatted: {@value}.
+     *  is formatted: {@value}.}</p>
      *
      *  @see JSONValue#formatTo(Formatter,int,int,int)
      */
     public static final int DEFAULT_INDENTATION = 2;
 
     /**
-     *  The name of the JSON String that holds the unit for the dimension from
-     *  a
+     *  <p>{@summary The name of the JSON String that holds the unit for the
+     *  dimension from a
      *  {@link DimensionedValue}:
-     *  {@value}.
+     *  {@value}.}</p>
      *
      *  @see #valueOf(DimensionedValue,Dimension)
      */
+    @SuppressWarnings( "FieldNamingConvention" )
     public static final String JSONField_Unit = "Unit";
 
     /**
-     *  The name of the JSON Number that holds the value from a
+     *  <p>{@summary The name of the JSON Number that holds the value from a
      *  {@link DimensionedValue}:
-     *  {@value}.
+     *  {@value}.}</p>
      *
      *  @see #valueOf(DimensionedValue,Dimension)
      */
+    @SuppressWarnings( "FieldNamingConvention" )
     public static final String JSONField_Value = "Value";
 
         /*---------*\
@@ -164,7 +167,7 @@ public sealed interface JSONBuilder
      *  @param  values  The values.
      *  @return The new array.
      */
-    public default JSONArray createArray( final BigDecimal [] values )
+    public default JSONArray createArray( final BigDecimal... values )
     {
         final var retValue = createArray();
         for( final var value : requireNonNullArgument( values, "values" ) )
@@ -184,7 +187,7 @@ public sealed interface JSONBuilder
      *  @param  values  The values.
      *  @return The new array.
      */
-    public default JSONArray createArray( final BigInteger [] values )
+    public default JSONArray createArray( final BigInteger... values )
     {
         final var retValue = createArray();
         for( final var value : requireNonNullArgument( values, "values" ) )
@@ -204,7 +207,7 @@ public sealed interface JSONBuilder
      *  @param  values  The values.
      *  @return The new array.
      */
-    public default JSONArray createArray( final double [] values )
+    public default JSONArray createArray( final double... values )
     {
         final var retValue = createArray();
         for( final var value : requireNonNullArgument( values, "values" ) )
@@ -224,7 +227,7 @@ public sealed interface JSONBuilder
      *  @param  values  The values.
      *  @return The new array.
      */
-    public default JSONArray createArray( final Double [] values )
+    public default JSONArray createArray( final Double... values )
     {
         final var retValue = createArray();
         for( final var value : requireNonNullArgument( values, "values" ) )
@@ -244,7 +247,7 @@ public sealed interface JSONBuilder
      *  @param  values  The values.
      *  @return The new array.
      */
-    public default JSONArray createArray( final float [] values )
+    public default JSONArray createArray( final float... values )
     {
         final var retValue = createArray();
         for( final var value : requireNonNullArgument( values, "values" ) )
@@ -264,7 +267,7 @@ public sealed interface JSONBuilder
      *  @param  values  The values.
      *  @return The new array.
      */
-    public default JSONArray createArray( final Float [] values )
+    public default JSONArray createArray( final Float... values )
     {
         final var retValue = createArray();
         for( final var value : requireNonNullArgument( values, "values" ) )
@@ -284,7 +287,7 @@ public sealed interface JSONBuilder
      *  @param  values  The values.
      *  @return The new array.
      */
-    public default JSONArray createArray( final int [] values )
+    public default JSONArray createArray( final int... values )
     {
         final var retValue = createArray();
         for( final var value : requireNonNullArgument( values, "values" ) )
@@ -304,7 +307,7 @@ public sealed interface JSONBuilder
      *  @param  values  The values.
      *  @return The new array.
      */
-    public default JSONArray createArray( final Integer [] values )
+    public default JSONArray createArray( final Integer... values )
     {
         final var retValue = createArray();
         for( final var value : requireNonNullArgument( values, "values" ) )
@@ -324,7 +327,7 @@ public sealed interface JSONBuilder
      *  @param  values  The values.
      *  @return The new array.
      */
-    public default JSONArray createArray( final JSONValue [] values )
+    public default JSONArray createArray( final JSONValue... values )
     {
         final var retValue = createArray();
         for( final var value : requireNonNullArgument( values, "values" ) )
@@ -344,7 +347,7 @@ public sealed interface JSONBuilder
      *  @param  values  The values.
      *  @return The new array.
      */
-    public default JSONArray createArray( final long [] values )
+    public default JSONArray createArray( final long... values )
     {
         final var retValue = createArray();
         for( final var value : requireNonNullArgument( values, "values" ) )
@@ -364,7 +367,7 @@ public sealed interface JSONBuilder
      *  @param  values  The values.
      *  @return The new array.
      */
-    public default JSONArray createArray( final Long [] values )
+    public default JSONArray createArray( final Long... values )
     {
         final var retValue = createArray();
         for( final var value : requireNonNullArgument( values, "values" ) )
@@ -438,7 +441,7 @@ public sealed interface JSONBuilder
      *      with the given name.
      *  @return The new object.
      */
-    public default JSONObject createObject( final Collection<String> names, final Function<String,JSONValue> provider )
+    public default JSONObject createObject( final Collection<String> names, final Function<? super String,? extends JSONValue> provider )
     {
         requireNonNullArgument( provider, "provider" );
         final var retValue = createObject();
@@ -488,11 +491,11 @@ public sealed interface JSONBuilder
     public static JSONBuilder getInstance() { return new JSONBuilderImpl(); }
 
     /**
-     *  Returns a
+     *  <p>{@summary Returns a
      *  {@link JSONValue}
      *  instance that represents the given
      *  {@link BigDecimal}
-     *  value.
+     *  value.}</p>
      *
      *  @param  value   The value.
      *  @return The JSON value that represents the given value.
@@ -500,11 +503,11 @@ public sealed interface JSONBuilder
     public JSONNumber valueOf( final BigDecimal value );
 
     /**
-     *  Returns a
+     *  <p>{@summary Returns a
      *  {@link JSONValue}
      *  instance that represents the given
      *  {@link BigInteger}
-     *  value.
+     *  value.}</p>
      *
      *  @param  value   The value
      *  @return The JSON value that represents the given value.
@@ -512,9 +515,9 @@ public sealed interface JSONBuilder
     public JSONNumber valueOf( final BigInteger value );
 
     /**
-     *  Returns a
+     *  <p>{@summary Returns a
      *  {@link JSONValue}
-     *  instance that represents the given {@code boolean} value.
+     *  instance that represents the given {@code boolean} value.}</p>
      *
      *  @param  value   The value
      *  @return The JSON value that represents the given value.
@@ -557,9 +560,9 @@ public sealed interface JSONBuilder
     }   //  valueOf()
 
     /**
-     *  Returns a
+     *  <p>{@summary Returns a
      *  {@link JSONValue}
-     *  instance that represents the given {@code double} value.
+     *  instance that represents the given {@code double} value.}</p>
      *
      *  @param  value   The value
      *  @return The JSON value that represents the given value.
@@ -567,11 +570,11 @@ public sealed interface JSONBuilder
     public JSONNumber valueOf( final double value );
 
     /**
-     *  Returns a
+     *  <p>{@summary Returns a
      *  {@link JSONValue}
      *  instance that represents the given
      *  {@link Double}
-     *  value.
+     *  value.}</p>
      *
      *  @param  value   The value
      *  @return The JSON value that represents the given value.
@@ -579,9 +582,9 @@ public sealed interface JSONBuilder
     public JSONNumber valueOf( final Double value );
 
     /**
-     *  Returns a
+     *  <p>{@summary Returns a
      *  {@link JSONValue}
-     *  instance that represents the given {@code float} value.
+     *  instance that represents the given {@code float} value.}</p>
      *
      *  @param  value   The value
      *  @return The JSON value that represents the given value.
@@ -589,11 +592,11 @@ public sealed interface JSONBuilder
     public JSONNumber valueOf( final float value );
 
     /**
-     *  Returns a
+     *  <p>{@summary Returns a
      *  {@link JSONValue}
      *  instance that represents the given
      *  {@link Float}
-     *  value.
+     *  value.}</p>
      *
      *  @param  value   The value
      *  @return The JSON value that represents the given value.
@@ -601,9 +604,9 @@ public sealed interface JSONBuilder
     public JSONNumber valueOf( final Float value );
 
     /**
-     *  Returns a
+     *  <p>{@summary Returns a
      *  {@link JSONValue}
-     *  instance that represents the given {@code int} value.
+     *  instance that represents the given {@code int} value.}</p>
      *
      *  @param  value   The value
      *  @return The JSON value that represents the given value.
@@ -611,11 +614,11 @@ public sealed interface JSONBuilder
     public JSONNumber valueOf( final int value );
 
     /**
-     *  Returns a
+     *  <p>{@summary Returns a
      *  {@link JSONValue}
      *  instance that represents the given
      *  {@link Integer}
-     *  value.
+     *  value.}</p>
      *
      *  @param  value   The value
      *  @return The JSON value that represents the given value.
@@ -623,9 +626,9 @@ public sealed interface JSONBuilder
     public JSONNumber valueOf( final Integer value );
 
     /**
-     *  Returns a
+     *  <p>{@summary Returns a
      *  {@link JSONValue}
-     *  instance that represents the given {@code long} value.
+     *  instance that represents the given {@code long} value.}</p>
      *
      *  @param  value   The value
      *  @return The JSON value that represents the given value.
@@ -633,11 +636,11 @@ public sealed interface JSONBuilder
     public JSONNumber valueOf( final long value );
 
     /**
-     *  Returns a
+     *  <p>{@summary Returns a
      *  {@link JSONValue}
      *  instance that represents the given
      *  {@link Long}
-     *  value.
+     *  value.}</p>
      *
      *  @param  value   The value
      *  @return The JSON value that represents the given value.
@@ -645,11 +648,11 @@ public sealed interface JSONBuilder
     public JSONNumber valueOf( final Long value );
 
     /**
-     *  Returns a
+     *  <p>{@summary Returns a
      *  {@link JSONValue}
      *  instance that represents the given
      *  {@link String}
-     *  value.
+     *  value.}</p>
      *
      *  @param  value   The value
      *  @return The JSON value that represents the given value.
@@ -657,9 +660,9 @@ public sealed interface JSONBuilder
     public JSONString valueOf( final String value );
 
     /**
-     *  Returns a
+     *  <p>{@summary Returns a
      *  {@link JSONValue}
-     *  instance that represents the {@null} value.
+     *  instance that represents the {@null} value.}</p>
      *
      *  @return The JSON value that represents {@null}.
      */

@@ -38,7 +38,7 @@ import org.tquadrat.foundation.annotation.ClassVersion;
  *  {@code String.format( "%10s", value )} may result in some unexpected
  *  output.</p>
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
  *  @version $Id: JSONValue.java 1258 2026-06-04 18:33:06Z tquadrat $
  *  @since 0.25.0
  *
@@ -58,7 +58,7 @@ public sealed interface JSONValue extends Formattable
      *  assuming that this value represents a JSON array.} If this is not the
      *  case, an
      *  {@link IllegalStateException}
-     *  is thrown.
+     *  is thrown.</p>
      *
      *  @return This {@code JSONValue} instance as a
      *      {@link JSONArray}.
@@ -82,7 +82,7 @@ public sealed interface JSONValue extends Formattable
      *  assuming that this value represents a JSON Boolean.} If this is not the
      *  case, an
      *  {@link IllegalStateException}
-     *  is thrown.
+     *  is thrown.</p>
      *
      *  @return This {@code JSONValue} instance as a
      *      {@link JSONLiteral}.
@@ -103,7 +103,7 @@ public sealed interface JSONValue extends Formattable
      *  assuming that this value represents a JSON number.} If this is not the
      *  case, an
      *  {@link IllegalStateException}
-     *  is thrown.
+     *  is thrown.</p>
      *
      *  @return This {@code JSONValue} instance as a
      *      {@link JSONNumber}.
@@ -124,7 +124,7 @@ public sealed interface JSONValue extends Formattable
      *  assuming that this value represents a JSON object.} If this is not the
      *  case, an
      *  {@link IllegalStateException}
-     *  is thrown.
+     *  is thrown.</p>
      *
      *  @return This {@code JSONValue} instance as a
      *      {@link JSONObject}.
@@ -145,7 +145,7 @@ public sealed interface JSONValue extends Formattable
      *  assuming that this value represents a JSON String.} If this is not the
      *  case, an
      *  {@link IllegalStateException}
-     *  is thrown.
+     *  is thrown.</p>
      *
      *  @return This {@code JSONValue} instance as a
      *      {@link JSONString}.
@@ -201,7 +201,7 @@ public sealed interface JSONValue extends Formattable
 
     /**
      *  <p>{@summary Detects whether this value represents the JSON literal
-     *  {@null}.}
+     *  {@null}.}</p>
      *
      *  @return {@true} if this value represents the
      *      {@linkplain JSONLiteral JSON literal}

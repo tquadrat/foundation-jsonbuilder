@@ -40,7 +40,7 @@ import org.tquadrat.foundation.jsonbuilder.JSONValue;
  *  <p>{@summary The implementation for the interface
  *  {@link JSONBuilder}.}
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
  *  @version $Id: JSONBuilderImpl.java 1190 2026-04-08 13:27:20Z tquadrat $
  *  @since 0.25.0
  *
@@ -54,9 +54,9 @@ public final class JSONBuilderImpl implements JSONBuilder
     ====** Attributes **=======================================================
         \*------------*/
     /**
-     *  The indentation that is used when a
+     *  <p>{@summary The indentation that is used when a
      *  {@link JSONValue}
-     *  is formatted.
+     *  is formatted.}</p>
      *
      *  @see JSONValue#formatTo(Formatter,int,int,int)
      */
@@ -66,7 +66,7 @@ public final class JSONBuilderImpl implements JSONBuilder
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  Creates a new instance of {@code JSONBuilder}.
+     *  <p>{@summary {@constructor}}</p>>
      */
     public JSONBuilderImpl()
     {

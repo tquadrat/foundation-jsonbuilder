@@ -47,7 +47,7 @@ public final class JSONNumberImpl implements JSONNumber
     ====** Attributes **=======================================================
         \*------------*/
     /**
-     *  The value.
+     *  <p>{@summary The value.}</p>
      */
     private final String m_Value;
 
@@ -55,7 +55,7 @@ public final class JSONNumberImpl implements JSONNumber
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  Creates a new instance of {@link JSONNumber}.
+     *  <p>{@summary {@constructor}}</p>>
      *
      *  @param  value   The value.
      */
@@ -83,7 +83,7 @@ public final class JSONNumberImpl implements JSONNumber
     }   //  equals()
 
     /**
-     * {@inheritDoc}
+     *  {@inheritDoc}
      */
     @Override
     public final void formatTo( final Formatter formatter, final int flags, final int width, final int precision )
@@ -172,6 +172,8 @@ public final class JSONNumberImpl implements JSONNumber
     /**
      *  <p>{@summary Validates whether the given value is a valid numerical
      *  value.}</p>
+     *  <p>The value must follow the same rules as for
+     *  {@link BigDecimal#BigDecimal(String)}.↓</p>
      *
      *  @param  value   The value.
      *  @return The given value.
@@ -179,10 +181,6 @@ public final class JSONNumberImpl implements JSONNumber
      */
     private static final String validateNumber( final String value ) throws IllegalArgumentException
     {
-        /*
-         * TODO This implementation works, but it is bad idea, because of the
-         */
-
         try
         {
             //noinspection ResultOfObjectAllocationIgnored

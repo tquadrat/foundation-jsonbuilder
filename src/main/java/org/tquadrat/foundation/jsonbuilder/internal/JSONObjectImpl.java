@@ -17,14 +17,14 @@
 
 package org.tquadrat.foundation.jsonbuilder.internal;
 
-import org.apiguardian.api.API;
-import org.tquadrat.foundation.annotation.ClassVersion;
-import org.tquadrat.foundation.jsonbuilder.JSONArray;
-import org.tquadrat.foundation.jsonbuilder.JSONBuilder;
-import org.tquadrat.foundation.jsonbuilder.JSONObject;
-import org.tquadrat.foundation.jsonbuilder.JSONValue;
-import org.tquadrat.foundation.lang.value.Dimension;
-import org.tquadrat.foundation.lang.value.DimensionedValue;
+import static java.lang.Integer.max;
+import static java.util.Collections.unmodifiableSequencedCollection;
+import static org.apiguardian.api.API.Status.INTERNAL;
+import static org.tquadrat.foundation.jsonbuilder.JSONLiteral.NULL;
+import static org.tquadrat.foundation.lang.CommonConstants.EMPTY_STRING;
+import static org.tquadrat.foundation.lang.Objects.hash;
+import static org.tquadrat.foundation.lang.Objects.requireNonNullArgument;
+import static org.tquadrat.foundation.lang.Objects.requireNotBlankArgument;
 
 import java.io.IOException;
 import java.io.UncheckedIOException;
@@ -38,20 +38,20 @@ import java.util.SequencedCollection;
 import java.util.SequencedMap;
 import java.util.StringJoiner;
 
-import static java.lang.Integer.max;
-import static java.util.Collections.unmodifiableSequencedCollection;
-import static org.apiguardian.api.API.Status.INTERNAL;
-import static org.tquadrat.foundation.jsonbuilder.JSONLiteral.NULL;
-import static org.tquadrat.foundation.lang.CommonConstants.EMPTY_STRING;
-import static org.tquadrat.foundation.lang.Objects.hash;
-import static org.tquadrat.foundation.lang.Objects.requireNonNullArgument;
-import static org.tquadrat.foundation.lang.Objects.requireNotBlankArgument;
+import org.apiguardian.api.API;
+import org.tquadrat.foundation.annotation.ClassVersion;
+import org.tquadrat.foundation.jsonbuilder.JSONArray;
+import org.tquadrat.foundation.jsonbuilder.JSONBuilder;
+import org.tquadrat.foundation.jsonbuilder.JSONObject;
+import org.tquadrat.foundation.jsonbuilder.JSONValue;
+import org.tquadrat.foundation.lang.value.Dimension;
+import org.tquadrat.foundation.lang.value.DimensionedValue;
 
 /**
  *  <p>{@summary The implementation for the interface
  *  {@link JSONObject}.}</p>
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
  *  @version $Id: JSONObjectImpl.java 1195 2026-04-15 21:33:40Z tquadrat $
  *  @since 0.25.0
  *
@@ -65,15 +65,15 @@ public final class JSONObjectImpl implements JSONObject
     ====** Attributes **=======================================================
         \*------------*/
     /**
-     *  The reference to the
+     *  <p>{@summary The reference to the
      *  {@link JSONBuilder}
      *  that was used to create this {@code JSONObject}, and that is used to
-     *  create the members.
+     *  create the members.}</p>
      */
     private final JSONBuilderImpl m_Builder;
 
     /**
-     *  The members of this {@code JSONObject}.
+     *  <p>{@summary The members of this {@code JSONObject}.}</p>
      */
     private final SequencedMap<String,JSONValue> m_Members = new LinkedHashMap<>();
 
@@ -81,7 +81,7 @@ public final class JSONObjectImpl implements JSONObject
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  Creates a new instance of {@code JSONObjectImpl}.
+     *  <p>{@summary {@constructor}}</p>>
      *
      *  @param  builder The reference to the
      *      {@link JSONBuilder}.
@@ -142,7 +142,7 @@ public final class JSONObjectImpl implements JSONObject
     }   //  equals()
 
     /**
-     * {@inheritDoc}
+     *  {@inheritDoc}
      */
     @Override
     public void formatTo( final Formatter formatter, final int flags, final int width, final int precision )

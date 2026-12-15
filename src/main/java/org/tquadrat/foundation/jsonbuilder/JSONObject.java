@@ -35,7 +35,7 @@ import org.tquadrat.foundation.lang.value.DimensionedValue;
 /**
  *  <p>{@summary The definition of a JSON object.}</p>
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
  *  @version $Id: JSONObject.java 1258 2026-06-04 18:33:06Z tquadrat $
  *  @since 0.25.0
  *
@@ -348,7 +348,7 @@ public sealed interface JSONObject extends Iterable<JSONValue>, JSONValue
     }   //  getString()
 
     /**
-     *  Checks whether this object has members.
+     *  <p>{@summary Checks whether this object has members.}</p>
      *
      *  @return {@true} if the object does not have any members,
      *      {@false} otherwise.

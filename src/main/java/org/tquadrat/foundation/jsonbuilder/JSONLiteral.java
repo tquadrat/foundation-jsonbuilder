@@ -32,23 +32,23 @@ import org.tquadrat.foundation.annotation.ClassVersion;
  *      <li>{@link #FALSE FALSE}</li>
  *  </ul>
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
  *  @version $Id: JSONLiteral.java 1258 2026-06-04 18:33:06Z tquadrat $
- *  @since 0.1.0
+ *  @since 0.25.0
  *
  *  @UMLGraph.link
  */
 @ClassVersion( sourceVersion = "$Id: JSONLiteral.java 1258 2026-06-04 18:33:06Z tquadrat $" )
-@API( status = STABLE, since = "0.1.0" )
+@API( status = STABLE, since = "0.25.0" )
 public enum JSONLiteral implements JSONValue
 {
         /*------------------*\
     ====** Enum Definitions **=================================================
         \*------------------*/
     /**
-     *  Represents the JSON literal {@null}.
+     *  <p>{@summary Represents the JSON literal {@null}.}</p>
      */
-    NULL( "null" )
+    @SuppressWarnings( "FieldNamingConvention" ) NULL( "null" )
     {
         /**
          *  {@inheritDoc}
@@ -58,9 +58,9 @@ public enum JSONLiteral implements JSONValue
     },
 
     /**
-     *  Represents the JSON literal {@true}.
+     *  <p>{@summary Represents the JSON literal {@true}.}</p>
      */
-    TRUE( "true" )
+    @SuppressWarnings( "FieldNamingConvention" ) TRUE( "true" )
     {
         /**
          *  {@inheritDoc}
@@ -70,9 +70,9 @@ public enum JSONLiteral implements JSONValue
     },
 
     /**
-     *  Represents the JSON literal {@false}.
+     *  <p>{@summary Represents the JSON literal {@false}.}</p>
      */
-    FALSE( "false" )
+    @SuppressWarnings( "FieldNamingConvention" ) FALSE( "false" )
     {
         /**
          *  {@inheritDoc}
@@ -85,7 +85,7 @@ public enum JSONLiteral implements JSONValue
     ====** Attributes **=======================================================
         \*------------*/
     /**
-     *  The value for the literal.
+     *  <p>{@summary The value for the literal.}</p>
      */
     private final String m_Value;
 
@@ -93,7 +93,7 @@ public enum JSONLiteral implements JSONValue
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  Creates a new instance of {@code JSONLiteral}.
+     *  <p>{@summary {@constructor}}</p>>
      *
      *  @param  value   The value.
      */

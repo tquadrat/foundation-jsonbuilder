@@ -29,7 +29,7 @@ import org.tquadrat.foundation.jsonbuilder.internal.JSONNumberImpl;
 /**
  *  <p>{@summary The definition of a JSON number.}</p>>
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
  *  @version $Id: JSONNumber.java 1187 2026-04-07 11:01:35Z tquadrat $
  *  @since 0.25.0
  *

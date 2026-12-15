@@ -60,7 +60,7 @@
 <span class="source-line-no">047</span><span id="line-47">    ====** Attributes **=======================================================</span>
 <span class="source-line-no">048</span><span id="line-48">        \*------------*/</span>
 <span class="source-line-no">049</span><span id="line-49">    /**</span>
-<span class="source-line-no">050</span><span id="line-50">     *  The value.</span>
+<span class="source-line-no">050</span><span id="line-50">     *  &lt;p&gt;{@summary The value.}&lt;/p&gt;</span>
 <span class="source-line-no">051</span><span id="line-51">     */</span>
 <span class="source-line-no">052</span><span id="line-52">    private final String m_Value;</span>
 <span class="source-line-no">053</span><span id="line-53"></span>
@@ -68,7 +68,7 @@
 <span class="source-line-no">055</span><span id="line-55">    ====** Constructors **=====================================================</span>
 <span class="source-line-no">056</span><span id="line-56">        \*--------------*/</span>
 <span class="source-line-no">057</span><span id="line-57">    /**</span>
-<span class="source-line-no">058</span><span id="line-58">     *  Creates a new instance of {@link JSONNumber}.</span>
+<span class="source-line-no">058</span><span id="line-58">     *  &lt;p&gt;{@summary {@constructor}}&lt;/p&gt;&gt;</span>
 <span class="source-line-no">059</span><span id="line-59">     *</span>
 <span class="source-line-no">060</span><span id="line-60">     *  @param  value   The value.</span>
 <span class="source-line-no">061</span><span id="line-61">     */</span>
@@ -96,7 +96,7 @@
 <span class="source-line-no">083</span><span id="line-83">    }   //  equals()</span>
 <span class="source-line-no">084</span><span id="line-84"></span>
 <span class="source-line-no">085</span><span id="line-85">    /**</span>
-<span class="source-line-no">086</span><span id="line-86">     * {@inheritDoc}</span>
+<span class="source-line-no">086</span><span id="line-86">     *  {@inheritDoc}</span>
 <span class="source-line-no">087</span><span id="line-87">     */</span>
 <span class="source-line-no">088</span><span id="line-88">    @Override</span>
 <span class="source-line-no">089</span><span id="line-89">    public final void formatTo( final Formatter formatter, final int flags, final int width, final int precision )</span>
@@ -185,42 +185,40 @@
 <span class="source-line-no">172</span><span id="line-172">    /**</span>
 <span class="source-line-no">173</span><span id="line-173">     *  &lt;p&gt;{@summary Validates whether the given value is a valid numerical</span>
 <span class="source-line-no">174</span><span id="line-174">     *  value.}&lt;/p&gt;</span>
-<span class="source-line-no">175</span><span id="line-175">     *</span>
-<span class="source-line-no">176</span><span id="line-176">     *  @param  value   The value.</span>
-<span class="source-line-no">177</span><span id="line-177">     *  @return The given value.</span>
-<span class="source-line-no">178</span><span id="line-178">     *  @throws IllegalArgumentException The given value is not a valid number.</span>
-<span class="source-line-no">179</span><span id="line-179">     */</span>
-<span class="source-line-no">180</span><span id="line-180">    private static final String validateNumber( final String value ) throws IllegalArgumentException</span>
-<span class="source-line-no">181</span><span id="line-181">    {</span>
-<span class="source-line-no">182</span><span id="line-182">        /*</span>
-<span class="source-line-no">183</span><span id="line-183">         * TODO This implementation works, but it is bad idea, because of the</span>
-<span class="source-line-no">184</span><span id="line-184">         */</span>
-<span class="source-line-no">185</span><span id="line-185"></span>
-<span class="source-line-no">186</span><span id="line-186">        try</span>
-<span class="source-line-no">187</span><span id="line-187">        {</span>
-<span class="source-line-no">188</span><span id="line-188">            //noinspection ResultOfObjectAllocationIgnored</span>
-<span class="source-line-no">189</span><span id="line-189">            new BigDecimal( requireNotBlankArgument( value, "value" ) );</span>
-<span class="source-line-no">190</span><span id="line-190">        }</span>
-<span class="source-line-no">191</span><span id="line-191">        catch( final NumberFormatException e )</span>
-<span class="source-line-no">192</span><span id="line-192">        {</span>
-<span class="source-line-no">193</span><span id="line-193">            throw new IllegalArgumentException( "The given value '%s' is not a valid number".formatted( value ), e );</span>
-<span class="source-line-no">194</span><span id="line-194">        }</span>
-<span class="source-line-no">195</span><span id="line-195"></span>
-<span class="source-line-no">196</span><span id="line-196">        //---* Done *----------------------------------------------------------</span>
-<span class="source-line-no">197</span><span id="line-197">        return value;</span>
-<span class="source-line-no">198</span><span id="line-198">    }   //  validateNumber()</span>
-<span class="source-line-no">199</span><span id="line-199"></span>
-<span class="source-line-no">200</span><span id="line-200">    /**</span>
-<span class="source-line-no">201</span><span id="line-201">     * {@inheritDoc}</span>
-<span class="source-line-no">202</span><span id="line-202">     */</span>
-<span class="source-line-no">203</span><span id="line-203">    @Override</span>
-<span class="source-line-no">204</span><span id="line-204">    public final String toString() { return m_Value; }</span>
-<span class="source-line-no">205</span><span id="line-205">}</span>
-<span class="source-line-no">206</span><span id="line-206">//  class JSONNumberImpl</span>
-<span class="source-line-no">207</span><span id="line-207"></span>
-<span class="source-line-no">208</span><span id="line-208">/*</span>
-<span class="source-line-no">209</span><span id="line-209"> *  End of File</span>
-<span class="source-line-no">210</span><span id="line-210"> */</span>
+<span class="source-line-no">175</span><span id="line-175">     *  &lt;p&gt;The value must follow the same rules as for</span>
+<span class="source-line-no">176</span><span id="line-176">     *  {@link BigDecimal#BigDecimal(String)}.↓&lt;/p&gt;</span>
+<span class="source-line-no">177</span><span id="line-177">     *</span>
+<span class="source-line-no">178</span><span id="line-178">     *  @param  value   The value.</span>
+<span class="source-line-no">179</span><span id="line-179">     *  @return The given value.</span>
+<span class="source-line-no">180</span><span id="line-180">     *  @throws IllegalArgumentException The given value is not a valid number.</span>
+<span class="source-line-no">181</span><span id="line-181">     */</span>
+<span class="source-line-no">182</span><span id="line-182">    private static final String validateNumber( final String value ) throws IllegalArgumentException</span>
+<span class="source-line-no">183</span><span id="line-183">    {</span>
+<span class="source-line-no">184</span><span id="line-184">        try</span>
+<span class="source-line-no">185</span><span id="line-185">        {</span>
+<span class="source-line-no">186</span><span id="line-186">            //noinspection ResultOfObjectAllocationIgnored</span>
+<span class="source-line-no">187</span><span id="line-187">            new BigDecimal( requireNotBlankArgument( value, "value" ) );</span>
+<span class="source-line-no">188</span><span id="line-188">        }</span>
+<span class="source-line-no">189</span><span id="line-189">        catch( final NumberFormatException e )</span>
+<span class="source-line-no">190</span><span id="line-190">        {</span>
+<span class="source-line-no">191</span><span id="line-191">            throw new IllegalArgumentException( "The given value '%s' is not a valid number".formatted( value ), e );</span>
+<span class="source-line-no">192</span><span id="line-192">        }</span>
+<span class="source-line-no">193</span><span id="line-193"></span>
+<span class="source-line-no">194</span><span id="line-194">        //---* Done *----------------------------------------------------------</span>
+<span class="source-line-no">195</span><span id="line-195">        return value;</span>
+<span class="source-line-no">196</span><span id="line-196">    }   //  validateNumber()</span>
+<span class="source-line-no">197</span><span id="line-197"></span>
+<span class="source-line-no">198</span><span id="line-198">    /**</span>
+<span class="source-line-no">199</span><span id="line-199">     * {@inheritDoc}</span>
+<span class="source-line-no">200</span><span id="line-200">     */</span>
+<span class="source-line-no">201</span><span id="line-201">    @Override</span>
+<span class="source-line-no">202</span><span id="line-202">    public final String toString() { return m_Value; }</span>
+<span class="source-line-no">203</span><span id="line-203">}</span>
+<span class="source-line-no">204</span><span id="line-204">//  class JSONNumberImpl</span>
+<span class="source-line-no">205</span><span id="line-205"></span>
+<span class="source-line-no">206</span><span id="line-206">/*</span>
+<span class="source-line-no">207</span><span id="line-207"> *  End of File</span>
+<span class="source-line-no">208</span><span id="line-208"> */</span>
 
 
 

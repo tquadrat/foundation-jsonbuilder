@@ -64,7 +64,7 @@ import org.tquadrat.foundation.lang.value.DimensionedValue;
  *  is thrown.</p>
  *  <p>An instance of {@code JSONArray} is not thread-safe.</p>
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
  *  @version $Id: JSONArray.java 1258 2026-06-04 18:33:06Z tquadrat $
  *  @since 0.25.0
  *
@@ -746,7 +746,7 @@ public sealed interface JSONArray extends Iterable<JSONValue>, JSONValue
     }   //  getString()
 
     /**
-     *  Checks whether this array has elements.
+     *  <p>{@summary Checks whether this array has elements.}</p>
      *
      *  @return {@true} if the object does not have any elements,
      *      {@false} otherwise.
@@ -1013,7 +1013,7 @@ public sealed interface JSONArray extends Iterable<JSONValue>, JSONValue
     public JSONObject setObject( final int index ) throws IndexOutOfBoundsException;
 
     /**
-     *  Returns the number of elements for this array.
+     *  <p>{@summary Returns the number of elements for this array.}</p>
      *
      * @return The number of members in this object.
      */
