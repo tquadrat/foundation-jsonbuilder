@@ -65,13 +65,13 @@ import org.tquadrat.foundation.lang.value.DimensionedValue;
  *  <p>An instance of {@code JSONArray} is not thread-safe.</p>
  *
  *  @author Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: JSONArray.java 1258 2026-06-04 18:33:06Z tquadrat $
+ *  @version $Id: JSONArray.java 1340 2026-12-15 08:57:17Z tquadrat $
  *  @since 0.25.0
  *
  *  @UMLGraph.link
  */
 @SuppressWarnings( "ClassWithTooManyMethods" )
-@ClassVersion( sourceVersion = "$Id: JSONArray.java 1258 2026-06-04 18:33:06Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: JSONArray.java 1340 2026-12-15 08:57:17Z tquadrat $" )
 @API( status = STABLE, since = "0.25.0" )
 public sealed interface JSONArray extends Iterable<JSONValue>, JSONValue
     permits JSONArrayImpl

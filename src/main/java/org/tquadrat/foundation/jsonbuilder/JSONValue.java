@@ -39,12 +39,12 @@ import org.tquadrat.foundation.annotation.ClassVersion;
  *  output.</p>
  *
  *  @author Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: JSONValue.java 1258 2026-06-04 18:33:06Z tquadrat $
+ *  @version $Id: JSONValue.java 1340 2026-12-15 08:57:17Z tquadrat $
  *  @since 0.25.0
  *
  *  @UMLGraph.link
  */
-@ClassVersion( sourceVersion = "$Id: JSONValue.java 1258 2026-06-04 18:33:06Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: JSONValue.java 1340 2026-12-15 08:57:17Z tquadrat $" )
 @API( status = STABLE, since = "0.25.0" )
 public sealed interface JSONValue extends Formattable
     permits JSONArray, JSONLiteral, JSONNumber, JSONObject, JSONString

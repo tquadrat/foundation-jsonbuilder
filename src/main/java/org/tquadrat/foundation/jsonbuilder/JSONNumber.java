@@ -30,12 +30,12 @@ import org.tquadrat.foundation.jsonbuilder.internal.JSONNumberImpl;
  *  <p>{@summary The definition of a JSON number.}</p>>
  *
  *  @author Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: JSONNumber.java 1187 2026-04-07 11:01:35Z tquadrat $
+ *  @version $Id: JSONNumber.java 1340 2026-12-15 08:57:17Z tquadrat $
  *  @since 0.25.0
  *
  *  @UMLGraph.link
  */
-@ClassVersion( sourceVersion = "$Id: JSONNumber.java 1187 2026-04-07 11:01:35Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: JSONNumber.java 1340 2026-12-15 08:57:17Z tquadrat $" )
 @API( status = STABLE, since = "0.25.0" )
 public sealed interface JSONNumber extends JSONValue
     permits JSONNumberImpl

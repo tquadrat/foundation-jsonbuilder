@@ -33,12 +33,12 @@ import org.tquadrat.foundation.jsonbuilder.JSONString;
  *  {@link JSONString}.}</p>
  *
  *  @author Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: JSONStringImpl.java 1190 2026-04-08 13:27:20Z tquadrat $
+ *  @version $Id: JSONStringImpl.java 1340 2026-12-15 08:57:17Z tquadrat $
  *  @since 0.25.0
  *
  *  @UMLGraph.link
  */
-@ClassVersion( sourceVersion = "$Id: JSONStringImpl.java 1190 2026-04-08 13:27:20Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: JSONStringImpl.java 1340 2026-12-15 08:57:17Z tquadrat $" )
 @API( status = INTERNAL, since = "0.25.0" )
 public final class JSONStringImpl implements JSONString
 {

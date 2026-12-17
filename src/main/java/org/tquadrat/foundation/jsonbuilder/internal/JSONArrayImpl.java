@@ -48,12 +48,12 @@ import org.tquadrat.foundation.lang.value.DimensionedValue;
  *  {@link JSONArray}.}</p>
  *
  *  @author Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: JSONArrayImpl.java 1195 2026-04-15 21:33:40Z tquadrat $
+ *  @version $Id: JSONArrayImpl.java 1340 2026-12-15 08:57:17Z tquadrat $
  *  @since 0.25.0
  *
  *  @UMLGraph.link
  */
-@ClassVersion( sourceVersion = "$Id: JSONArrayImpl.java 1195 2026-04-15 21:33:40Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: JSONArrayImpl.java 1340 2026-12-15 08:57:17Z tquadrat $" )
 @API( status = INTERNAL, since = "0.25.0" )
 public final class JSONArrayImpl implements JSONArray
 {
