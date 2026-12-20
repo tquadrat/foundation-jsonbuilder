@@ -8,8 +8,8 @@ The Foundation JSON Builder
     <dependency>
       <groupId>org.tquadrat.library</groupId>
       <artifactId>org.tquadrat.foundation.jsonbuilder</artifactId>
-      <version>0.25.16</version>
+      <version>0.25.17</version>
     </dependency>
     ```
 ---  
-Last updated: 2026-12-17T10:21:20.361458955+01:00[Europe/Berlin]
+Last updated: 2026-12-20T13:52:16.786611874+01:00[Europe/Berlin]
