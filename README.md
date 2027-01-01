@@ -12,4 +12,4 @@ The Foundation JSON Builder
     </dependency>
     ```
 ---  
-Last updated: 2027-01-01T12:03:05.753610146+01:00[Europe/Berlin]
+Last updated: 2027-01-01T13:47:05.823958751+01:00[Europe/Berlin]
